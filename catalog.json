@@ -1,6 +1,17 @@
 {
   "files": [
     {
+      "title": "Colorectal Cancer – Chapter Mind Map",
+      "subject": "Gastroenterology",
+      "kind": "Image",
+      "path": "files/gastroenterology/colorectal-cancer-mindmap.png",
+      "qr": "qr/gastroenterology/colorectal-cancer-mindmap-qr.png",
+      "url": "https://youssif3863.github.io/ymnotes-files/files/gastroenterology/colorectal-cancer-mindmap.png",
+      "bytes": 2375058,
+      "added": "2026-11-28",
+      "updated": "2026-11-28"
+    },
+    {
       "title": "Ulcerative Colitis vs Crohn's Disease",
       "subject": "Gastroenterology",
       "kind": "Image",
