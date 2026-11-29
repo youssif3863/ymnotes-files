@@ -1,6 +1,17 @@
 {
   "files": [
     {
+      "title": "Anorectal Diseases – Illustrated Mind Map",
+      "subject": "Gastroenterology",
+      "kind": "Image",
+      "path": "files/gastroenterology/anorectal-mindmap.png",
+      "qr": "qr/gastroenterology/anorectal-mindmap-qr.png",
+      "url": "https://youssif3863.github.io/ymnotes-files/files/gastroenterology/anorectal-mindmap.png",
+      "bytes": 3234261,
+      "added": "2026-11-29",
+      "updated": "2026-11-29"
+    },
+    {
       "title": "Colorectal Cancer – Chapter Mind Map",
       "subject": "Gastroenterology",
       "kind": "Image",

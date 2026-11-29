@@ -18,6 +18,7 @@ Browse everything at **https://youssif3863.github.io/ymnotes-files/**
 ## Index
 | Subject | Title | Type | QR |
 |---|---|---|---|
+| Gastroenterology | [Anorectal Diseases – Illustrated Mind Map](files/gastroenterology/anorectal-mindmap.png) | Image | [QR](qr/gastroenterology/anorectal-mindmap-qr.png) |
 | Gastroenterology | [Colorectal Cancer – Chapter Mind Map](files/gastroenterology/colorectal-cancer-mindmap.png) | Image | [QR](qr/gastroenterology/colorectal-cancer-mindmap-qr.png) |
 | Gastroenterology | [Ulcerative Colitis vs Crohn's Disease](files/gastroenterology/uc-vs-crohns.png) | Image | [QR](qr/gastroenterology/uc-vs-crohns-qr.png) |
 | General Surgery | [Hernia Study Roadmap](files/general-surgery/hernia-study-roadmap.png) | Image | [QR](qr/general-surgery/hernia-study-roadmap-qr.png) |
