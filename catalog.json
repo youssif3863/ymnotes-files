@@ -76,6 +76,17 @@
       "bytes": 2063180,
       "added": "2026-11-05",
       "updated": "2026-11-05"
+    },
+    {
+      "title": "Nasogastric Tube – OSCE Guide",
+      "subject": "Skills Lab",
+      "kind": "PDF",
+      "path": "files/skills-lab/ng-tube.pdf",
+      "qr": "qr/skills-lab/ng-tube-qr.png",
+      "url": "https://youssif3863.github.io/ymnotes-files/files/skills-lab/ng-tube.pdf",
+      "bytes": 457907,
+      "added": "2026-12-03",
+      "updated": "2026-12-03"
     }
   ]
 }
