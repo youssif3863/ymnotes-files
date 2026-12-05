@@ -98,6 +98,17 @@
       "bytes": 457907,
       "added": "2026-12-03",
       "updated": "2026-12-03"
+    },
+    {
+      "title": "Obstetric Skill Lab – Exam Road",
+      "subject": "Skills Lab",
+      "kind": "PDF",
+      "path": "files/skills-lab/obstetric-skill-lab.pdf",
+      "qr": "qr/skills-lab/obstetric-skill-lab-qr.png",
+      "url": "https://youssif3863.github.io/ymnotes-files/files/skills-lab/obstetric-skill-lab.pdf",
+      "bytes": 3758867,
+      "added": "2026-12-05",
+      "updated": "2026-12-05"
     }
   ]
 }

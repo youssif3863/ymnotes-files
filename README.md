@@ -27,3 +27,4 @@ Browse everything at **https://youssif3863.github.io/ymnotes-files/**
 | General Surgery | [Intestinal Obstruction: Distinctive Signs](files/general-surgery/io-signs.png) | Image | [QR](qr/general-surgery/io-signs-qr.png) |
 | Skills Lab | [Breaking Bad News – OSCE Guide](files/skills-lab/bad-news.pdf) | PDF | [QR](qr/skills-lab/bad-news-qr.png) |
 | Skills Lab | [Nasogastric Tube – OSCE Guide](files/skills-lab/ng-tube.pdf) | PDF | [QR](qr/skills-lab/ng-tube-qr.png) |
+| Skills Lab | [Obstetric Skill Lab – Exam Road](files/skills-lab/obstetric-skill-lab.pdf) | PDF | [QR](qr/skills-lab/obstetric-skill-lab-qr.png) |
