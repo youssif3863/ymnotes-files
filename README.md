@@ -20,6 +20,7 @@ Browse everything at **https://youssif3863.github.io/ymnotes-files/**
 |---|---|---|---|
 | Gastroenterology | [Anorectal Diseases – Illustrated Mind Map](files/gastroenterology/anorectal-mindmap.png) | Image | [QR](qr/gastroenterology/anorectal-mindmap-qr.png) |
 | Gastroenterology | [Colorectal Cancer – Chapter Mind Map](files/gastroenterology/colorectal-cancer-mindmap.png) | Image | [QR](qr/gastroenterology/colorectal-cancer-mindmap-qr.png) |
+| Gastroenterology | [Hepatology & Hepatic Surgery – Mind Plan](files/gastroenterology/liver-map.png) | Image | [QR](qr/gastroenterology/liver-map-qr.png) |
 | Gastroenterology | [Ulcerative Colitis vs Crohn's Disease](files/gastroenterology/uc-vs-crohns.png) | Image | [QR](qr/gastroenterology/uc-vs-crohns-qr.png) |
 | General Surgery | [Hernia Study Roadmap](files/general-surgery/hernia-study-roadmap.png) | Image | [QR](qr/general-surgery/hernia-study-roadmap-qr.png) |
 | General Surgery | [Hernias and Inguinoscrotal Swellings](files/general-surgery/hernias-swellings.pdf) | PDF | [QR](qr/general-surgery/hernias-swellings-qr.png) |
