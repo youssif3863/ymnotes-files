@@ -18,6 +18,7 @@ Browse everything at **https://youssif3863.github.io/ymnotes-files/**
 ## Index
 | Subject | Title | Type | QR |
 |---|---|---|---|
+| Gastroenterology | [Acute Hepatitis - Exam Summary](files/gastroenterology/acute-hepatitis.png) | Image | [QR](qr/gastroenterology/acute-hepatitis-qr.png) |
 | Gastroenterology | [Anorectal Diseases – Illustrated Mind Map](files/gastroenterology/anorectal-mindmap.png) | Image | [QR](qr/gastroenterology/anorectal-mindmap-qr.png) |
 | Gastroenterology | [Colorectal Cancer – Chapter Mind Map](files/gastroenterology/colorectal-cancer-mindmap.png) | Image | [QR](qr/gastroenterology/colorectal-cancer-mindmap-qr.png) |
 | Gastroenterology | [Hepatology & Hepatic Surgery – Mind Plan](files/gastroenterology/liver-map.png) | Image | [QR](qr/gastroenterology/liver-map-qr.png) |

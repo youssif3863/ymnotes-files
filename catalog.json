@@ -1,6 +1,17 @@
 {
   "files": [
     {
+      "title": "Acute Hepatitis - Exam Summary",
+      "subject": "Gastroenterology",
+      "kind": "Image",
+      "path": "files/gastroenterology/acute-hepatitis.png",
+      "qr": "qr/gastroenterology/acute-hepatitis-qr.png",
+      "url": "https://youssif3863.github.io/ymnotes-files/files/gastroenterology/acute-hepatitis.png",
+      "bytes": 870064,
+      "added": "2026-12-20",
+      "updated": "2026-12-20"
+    },
+    {
       "title": "Anorectal Diseases – Illustrated Mind Map",
       "subject": "Gastroenterology",
       "kind": "Image",
