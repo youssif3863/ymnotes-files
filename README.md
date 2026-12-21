@@ -22,6 +22,7 @@ Browse everything at **https://youssif3863.github.io/ymnotes-files/**
 | Gastroenterology | [Anorectal Diseases – Illustrated Mind Map](files/gastroenterology/anorectal-mindmap.png) | Image | [QR](qr/gastroenterology/anorectal-mindmap-qr.png) |
 | Gastroenterology | [Colorectal Cancer – Chapter Mind Map](files/gastroenterology/colorectal-cancer-mindmap.png) | Image | [QR](qr/gastroenterology/colorectal-cancer-mindmap-qr.png) |
 | Gastroenterology | [Hepatology & Hepatic Surgery – Mind Plan](files/gastroenterology/liver-map.png) | Image | [QR](qr/gastroenterology/liver-map-qr.png) |
+| Gastroenterology | [Herpesvirus Hepatitis - Exam Summary](files/gastroenterology/herpes-hepatitis.png) | Image | [QR](qr/gastroenterology/herpes-hepatitis-qr.png) |
 | Gastroenterology | [Inside a Hepatic Sinusoid](files/gastroenterology/sinusoid.png) | Image | [QR](qr/gastroenterology/sinusoid-qr.png) |
 | Gastroenterology | [Liver Blood Tests – Mind Plan](files/gastroenterology/liver-blood-tests.png) | Image | [QR](qr/gastroenterology/liver-blood-tests-qr.png) |
 | Gastroenterology | [Ulcerative Colitis vs Crohn's Disease](files/gastroenterology/uc-vs-crohns.png) | Image | [QR](qr/gastroenterology/uc-vs-crohns-qr.png) |
